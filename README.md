@@ -5,7 +5,7 @@
 <h1 align="center">Orange Roulette PS4</h1>
 
 <p align="center">
-  Port de Orange Roulette adaptado para PlayStation 4.
+  An unofficial PlayStation 4 port of Orange Roulette.
 </p>
 
 <p align="center">
@@ -14,9 +14,7 @@
   <img src="https://img.shields.io/badge/Status-Released-2ea44f?style=for-the-badge" alt="Released">
 </p>
 
----
-
-##About Orange Roulette
+About Orange Roulette
 
 Orange Roulette is an indie roulette-style game built around chance, tension, and unpredictable outcomes. Its gameplay focuses on risk-taking, luck, and short rounds where every decision can change the result.
 
