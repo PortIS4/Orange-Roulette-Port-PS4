@@ -1,71 +1,115 @@
- <p align="center">
-  <img src="orange_roulette_banner.webp" alt="Orange Roulette PS4" width="100%">
-</p>
+  <div align="center">
 
-<h1 align="center">Orange Roulette PS4</h1>
+<img src="orange_roulette_banner.webp" alt="Orange Roulette PS4" width="100%">
 
-<p align="center">
-  An unofficial PlayStation 4 port of Orange Roulette.
-</p>
+# ORANGE ROULETTE PS4
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-PS4-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="PS4">
-  <img src="https://img.shields.io/badge/Port-Homebrew-orange?style=for-the-badge" alt="Homebrew">
-  <img src="https://img.shields.io/badge/Status-Released-2ea44f?style=for-the-badge" alt="Released">
-</p>
+### The Orange Roulette experience, now on PlayStation 4.
 
-About Orange Roulette
+<img src="https://img.shields.io/badge/PLATFORM-PLAYSTATION%204-003791?style=for-the-badge&logo=playstation&logoColor=white">
+<img src="https://img.shields.io/badge/TYPE-HOMEBREW-orange?style=for-the-badge">
+<img src="https://img.shields.io/badge/STATUS-RELEASED-2ea44f?style=for-the-badge">
 
-Orange Roulette is an indie roulette-style game built around chance, tension, and unpredictable outcomes. Its gameplay focuses on risk-taking, luck, and short rounds where every decision can change the result.
+<br>
 
-About This Port
+<a href="../../releases/latest">
+<img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-2ea44f?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
-Orange Roulette PS4 is an unofficial port developed to bring the original game to the PlayStation 4 platform.
+</div>
 
-This project aims to make Orange Roulette playable directly on PS4, adapting the original game to run on the console.
+---
 
-Features
+# 🎮 ABOUT ORANGE ROULETTE
 
-Play Orange Roulette on PlayStation 4.
+**Orange Roulette** is an indie roulette-style game built around chance, tension and unpredictable outcomes.
 
-Adapted to the PS4 platform.
+The gameplay focuses on luck, risk-taking and decisions that can change the course of each round.
 
-Homebrew PKG installation.
+# 🍊 ABOUT THIS PORT
 
-Designed for console gameplay.
+**Orange Roulette PS4** is an unofficial port that brings the original Orange Roulette experience to the PlayStation 4.
 
-Standalone application.
+The project aims to make the game playable directly on the console through a standalone homebrew application.
 
-Installation
+# ✨ FEATURES
 
-Download the latest PKG from the Releases section.
+- Original Orange Roulette experience.
+- Adapted for PlayStation 4.
+- Standalone PKG application.
+- Console-based gameplay.
+- Homebrew compatibility.
 
-Transfer the PKG file to your PS4 using USB or FTP.
+# 📥 INSTALLATION
 
-Install it using GoldHEN and Package Installer.
+### REQUIREMENTS
 
-Find Orange Roulette in your PS4 home screen.
+- PlayStation 4.
+- Compatible system with GoldHEN.
+- Orange Roulette PS4 `.PKG` file.
 
-Launch the game and enjoy!
+### STEP 1 — DOWNLOAD
 
-Requires a compatible PS4 system with GoldHEN enabled.
+Download the latest version from GitHub Releases.
 
-Screenshots
+<div align="center">
 
-Screenshots of the game running on PlayStation 4 will be added here.
+[![Download](https://img.shields.io/badge/DOWNLOAD-PKG-2ea44f?style=for-the-badge&logo=github)](../../releases/latest)
 
-Credits
+</div>
 
-Original game: Orange Roulette.
+### STEP 2 — TRANSFER
 
-PS4 port: PortIS4.
+Transfer the downloaded `.PKG` file to your PS4 using a USB drive or FTP.
 
-Port developer: SK.
+### STEP 3 — INSTALL
 
-Development tools: OpenOrbis PS4 Toolchain.
+On your PS4, open:
 
-Disclaimer
+```text
+Settings
+   └── Debug Settings
+         └── Game
+               └── Package Installer
+```
 
-This is an unofficial fan-made port. It is not affiliated with, endorsed by, or officially supported by the original creators of Orange Roulette or Sony Interactive Entertainment.
+Select the Orange Roulette PKG file to install it.
+
+### STEP 4 — PLAY
+
+Return to the PS4 home screen, launch **Orange Roulette**, and enjoy!
+
+---
+
+# 📸 SCREENSHOTS
+
+Screenshots of Orange Roulette running on PlayStation 4 will be added here.
+
+---
+
+# 🛠️ DEVELOPMENT
+
+| Component | Details |
+|---|---|
+| Platform | PlayStation 4 |
+| Project type | Game port |
+| Package format | PKG |
+| Toolchain | OpenOrbis PS4 Toolchain |
+
+---
+
+# 👥 CREDITS
+
+- **Original game:** Orange Roulette
+- **PS4 port:** PortIS4
+- **Port developer:** SK
+- **Development tools:** OpenOrbis
+
+---
+
+# ⚠️ DISCLAIMER
+
+This is an unofficial, fan-made port. It is not affiliated with, endorsed by, or officially supported by the original creators of Orange Roulette or Sony Interactive Entertainment.
 
 All rights and trademarks related to the original game belong to their respective owners.
+
