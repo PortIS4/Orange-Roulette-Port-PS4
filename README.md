@@ -16,45 +16,58 @@
 
 ---
 
-## ¿Qué es Orange Roulette PS4?
+##About Orange Roulette
 
-Orange Roulette PS4 es una adaptación del juego **Orange Roulette** para la consola PlayStation 4.
+Orange Roulette is an indie roulette-style game built around chance, tension, and unpredictable outcomes. Its gameplay focuses on risk-taking, luck, and short rounds where every decision can change the result.
 
-Este proyecto permite disfrutar del juego directamente desde la consola, sin necesidad de ejecutarlo desde una PC.
+About This Port
 
-El port fue desarrollado para llevar la experiencia original a PS4, adaptando su funcionamiento a la plataforma.
+Orange Roulette PS4 is an unofficial port developed to bring the original game to the PlayStation 4 platform.
 
-## Características
+This project aims to make Orange Roulette playable directly on PS4, adapting the original game to run on the console.
 
-- Port adaptado para PlayStation 4.
-- Ejecución directa desde la consola.
-- Interfaz adaptada para PS4.
-- Compatibilidad con controles de PlayStation.
-- Distribución mediante archivo PKG.
+Features
 
-## Instalación
+Play Orange Roulette on PlayStation 4.
 
-1. Descargá el PKG desde la sección [Releases](../../releases/latest).
-2. Transferí el archivo a tu PS4 mediante USB o FTP.
-3. Instalalo utilizando GoldHEN y Package Installer.
-4. Buscá Orange Roulette en el menú de la consola.
-5. Abrí el juego y disfrutá.
+Adapted to the PS4 platform.
 
-> Requiere una PS4 compatible con homebrew y GoldHEN activo para instalar el PKG.
+Homebrew PKG installation.
 
-## Capturas
+Designed for console gameplay.
 
-Próximamente se agregarán imágenes del juego ejecutándose en PlayStation 4.
+Standalone application.
 
-## Créditos
+Installation
 
-- Juego original: Orange Roulette.
-- Port para PS4: **PortIS4**.
-- Créditos del port: **SK**.
-- Herramientas: OpenOrbis PS4 Toolchain.
+Download the latest PKG from the Releases section.
 
-## Aviso
+Transfer the PKG file to your PS4 using USB or FTP.
 
-Este proyecto es un port no oficial y no está afiliado ni respaldado por los creadores originales de Orange Roulette o Sony.
+Install it using GoldHEN and Package Installer.
 
-Los derechos del juego original pertenecen a sus respectivos autores.
+Find Orange Roulette in your PS4 home screen.
+
+Launch the game and enjoy!
+
+Requires a compatible PS4 system with GoldHEN enabled.
+
+Screenshots
+
+Screenshots of the game running on PlayStation 4 will be added here.
+
+Credits
+
+Original game: Orange Roulette.
+
+PS4 port: PortIS4.
+
+Port developer: SK.
+
+Development tools: OpenOrbis PS4 Toolchain.
+
+Disclaimer
+
+This is an unofficial fan-made port. It is not affiliated with, endorsed by, or officially supported by the original creators of Orange Roulette or Sony Interactive Entertainment.
+
+All rights and trademarks related to the original game belong to their respective owners.
