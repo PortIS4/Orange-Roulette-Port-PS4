@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="assets/orange_roulette_banner.png" alt="Orange Roulette PS4" width="100%">
+  <img src="assets/orange_roulette_banner.webp" alt="Orange Roulette PS4" width="100%">
 </p>
 
 <h1 align="center">Orange Roulette PS4</h1>
